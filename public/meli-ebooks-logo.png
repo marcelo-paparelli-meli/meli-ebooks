@@ -1,0 +1,667 @@
+<!doctype html>
+	<!--[if !IE]>
+	<html class="no-js non-ie" lang="pt-BR"
+	prefix="og: https://ogp.me/ns#"  prefix="og: http://ogp.me/ns#"> <![endif]-->
+	<!--[if IE 7 ]>
+	<html class="no-js ie7" lang="pt-BR"
+	prefix="og: https://ogp.me/ns#"  prefix="og: http://ogp.me/ns#"> <![endif]-->
+	<!--[if IE 8 ]>
+	<html class="no-js ie8" lang="pt-BR"
+	prefix="og: https://ogp.me/ns#"  prefix="og: http://ogp.me/ns#"> <![endif]-->
+	<!--[if IE 9 ]>
+	<html class="no-js ie9" lang="pt-BR"
+	prefix="og: https://ogp.me/ns#"  prefix="og: http://ogp.me/ns#"> <![endif]-->
+	<!--[if gt IE 9]><!-->
+<html class="no-js" lang="pt-BR"
+	prefix="og: https://ogp.me/ns#"  prefix="og: http://ogp.me/ns#"> <!--<![endif]-->
+<head><style>img.lazy{min-height:1px}</style><link rel="preload" href="https://blog.clubedeautores.com.br/wp-content/plugins/w3-total-cache/pub/js/lazyload.min.js" as="script">
+
+<script>
+	window.onload = function (){
+		let urlHref = window.location.href;
+
+		//Remoção de noindex nas paginações de posts
+		var url_base_page = 'https://blog.clubedeautores.com.br' + '/page/';
+		if(urlHref.indexOf(url_base_page) != -1)
+		{
+			document.querySelector("[name='robots']").remove()
+		}
+
+		//INSERÇÃO DE NOINDEX PARA PÁGINAS DE TAG
+		var urlPath = window.location.pathname;
+		arrayUrl = urlPath.split('/');
+
+		for (var i = 0; i < arrayUrl.length; i++) {
+		  if(arrayUrl[i]==="tag"){
+			//<meta name="robots" content="noindex">
+			//<meta name="googlebot" content="noindex">
+			
+			var metaFull = document.createElement("meta");
+				metaFull.setAttribute("name","robots");
+				metaFull.setAttribute("content" , "noindex");
+				document.head.appendChild(metaFull);
+
+			var metaGoogle = document.createElement("meta");
+				metaGoogle.setAttribute("name","googlebot");
+				metaGoogle.setAttribute("content" , "noindex");
+				document.head.appendChild(metaGoogle);	
+		  }
+		}
+
+		//FUNÇÃO PARA CORRIGIR O CANONICAL
+		var base_url = window.location.origin;
+		document.querySelector("link[rel=\'canonical\']").setAttribute("href",urlHref);
+		//https://localhost/cdablog/?pagedr=14
+		var urlNext = urlHref.split("/page/");
+		urlNext[1] = urlNext[1].replace(/[^\d]+/g,'');
+		if(urlNext[1]!=undefined){
+			var valorNext = (parseInt(urlNext[1])+1);
+			document.querySelector("link[rel=\'next\']").setAttribute("href",urlNext[0]+"/page/"+valorNext);
+			if(urlNext[1]==2){
+				var linkRelPrev = document.createElement("link");
+				linkRelPrev.setAttribute("rel","prev");
+				linkRelPrev.setAttribute("href" ,base_url);
+				document.head.appendChild(linkRelPrev);	
+			}
+			else{
+				var linkRelPrev = document.createElement("link");
+				linkRelPrev.setAttribute("rel","prev");
+				var urlPrev = url.split("/page/");
+				var valorPrev = (parseInt(urlPrev[1])-1);
+				linkRelPrev.setAttribute("href" ,urlPrev[0] + "/page/" + valorPrev);
+				document.head.appendChild(linkRelPrev);	
+
+			}
+		}
+		else{
+			document.querySelector("link[rel=\'next\']").setAttribute("href",url+"/page/2");
+		}
+	};
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KK4MV3T');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="PMCUh4-97_6W4JKXAMmaJQRRhAF6dBcrov4d85ucQKs" />
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://blog.clubedeautores.com.br/xmlrpc.php">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Slab:wght@300;400;700&display=swap" rel="stylesheet">
+
+
+<link href="https://blog.clubedeautores.com.br/download-2-png" hreflang="pt" rel="alternate" />
+<link href="https://blog.clubedeautores.com.br/download-2-png" hreflang='x-default' rel='alternate'>
+
+<link rel="shortcut icon" type="image/x-icon" href="https://blog.clubedeautores.com.br/wp-content/uploads/2021/07/favicon.png" />
+
+		<!-- All in One SEO 4.0.17 -->
+		<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+		<meta property="og:site_name" content="Blog Clube de Autores | Tudo sobre publicação independente" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="download-2.png | Blog Clube de Autores" />
+		<meta property="article:published_time" content="2022-07-26T15:19:36Z" />
+		<meta property="article:modified_time" content="2022-10-18T23:22:36Z" />
+		<meta property="twitter:card" content="summary" />
+		<meta property="twitter:domain" content="blog.clubedeautores.com.br" />
+		<meta property="twitter:title" content="download-2.png | Blog Clube de Autores" />
+		<meta name="google" content="nositelinkssearchbox" />
+		<script type="application/ld+json" class="aioseo-schema">
+			{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebSite","@id":"https:\/\/blog.clubedeautores.com.br\/#website","url":"https:\/\/blog.clubedeautores.com.br\/","name":"Blog Clube de Autores","description":"Tudo sobre publica\u00e7\u00e3o independente","publisher":{"@id":"https:\/\/blog.clubedeautores.com.br\/#organization"}},{"@type":"Organization","@id":"https:\/\/blog.clubedeautores.com.br\/#organization","name":"Clube de Autores","url":"https:\/\/blog.clubedeautores.com.br\/"},{"@type":"BreadcrumbList","@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#breadcrumblist","itemListElement":[{"@type":"ListItem","@id":"https:\/\/blog.clubedeautores.com.br\/#listItem","position":"1","item":{"@id":"https:\/\/blog.clubedeautores.com.br\/#item","name":"Home","description":"Dicas para escritores iniciantes e experientes! Fique por dentro do mercado de autopublica\u00e7\u00e3o, saiba como lan\u00e7ar uma obra gratuitamente e aprimore suas habilidades textuais com nossos tutoriais.","url":"https:\/\/blog.clubedeautores.com.br\/"},"nextItem":"https:\/\/blog.clubedeautores.com.br\/download-2-png#listItem"},{"@type":"ListItem","@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#listItem","position":"2","item":{"@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#item","name":"download-2.png","url":"https:\/\/blog.clubedeautores.com.br\/download-2-png"},"previousItem":"https:\/\/blog.clubedeautores.com.br\/#listItem"}]},{"@type":"Person","@id":"https:\/\/blog.clubedeautores.com.br\/author\/clubedeautores#author","url":"https:\/\/blog.clubedeautores.com.br\/author\/clubedeautores","name":"Clube de Autores","image":{"@type":"ImageObject","@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#authorImage","url":"https:\/\/secure.gravatar.com\/avatar\/5b151ddee02aee26df7b2bdf696c234c?s=96&d=mm&r=g","width":"96","height":"96","caption":"Clube de Autores"}},{"@type":"ItemPage","@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#itempage","url":"https:\/\/blog.clubedeautores.com.br\/download-2-png","name":"download-2.png | Blog Clube de Autores","inLanguage":"pt-BR","isPartOf":{"@id":"https:\/\/blog.clubedeautores.com.br\/#website"},"breadcrumb":{"@id":"https:\/\/blog.clubedeautores.com.br\/download-2-png#breadcrumblist"},"author":"https:\/\/blog.clubedeautores.com.br\/download-2-png#author","creator":"https:\/\/blog.clubedeautores.com.br\/download-2-png#author","datePublished":"2022-07-26T15:19:36-03:00","dateModified":"2022-10-18T23:22:36-03:00"}]}
+		</script>
+		<!-- All in One SEO -->
+
+<title itemprop="name">download-2.png | Blog Clube de Autores</title>
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Feed para Blog Clube de Autores &raquo;" href="https://blog.clubedeautores.com.br/feed" />
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Blog Clube de Autores &raquo;" href="https://blog.clubedeautores.com.br/comments/feed" />
+<link rel="alternate" type="application/rss+xml" title="Feed de comentários para Blog Clube de Autores &raquo; download-2.png" href="https://blog.clubedeautores.com.br/feed/?attachment_id=7226" />
+<link rel="alternate" type="application/rss+xml" title="Blog Clube de Autores &raquo; Stories Feed" href="https://blog.clubedeautores.com.br/web-stories/feed/">		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/blog.clubedeautores.com.br\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.7"}};
+			!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){var a=String.fromCharCode;p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,e),0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,t),0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(!p||!p.fillText)return!1;switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s([127987,65039,8205,9895,65039],[127987,65039,8203,9895,65039])?!1:!s([55356,56826,55356,56819],[55356,56826,8203,55356,56819])&&!s([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]);case"emoji":return!s([55357,56424,8205,55356,57212],[55357,56424,8203,55356,57212])}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(n=t.source||{}).concatemoji?c(n.concatemoji):n.wpemoji&&n.twemoji&&(c(n.twemoji),c(n.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css'  href='https://blog.clubedeautores.com.br/wp-includes/css/dist/block-library/style.min.css?ver=5.7' type='text/css' media='all' />
+<link rel='stylesheet' id='7c34b84ad-css'  href='https://blog.clubedeautores.com.br/wp-content/uploads/essential-addons-elementor/734e5f942.min.css?ver=1760710400' type='text/css' media='all' />
+<link rel='stylesheet' id='sparkling-bootstrap-css'  href='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/css/bootstrap.min.css?ver=5.7' type='text/css' media='all' />
+<link rel='stylesheet' id='sparkling-icons-css'  href='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/css/font-awesome.min.css?ver=5.7' type='text/css' media='all' />
+<link rel='stylesheet' id='sparkling-style-css'  href='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/style.css?ver=1.0.0.1' type='text/css' media='all' />
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.5.1' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2' id='jquery-migrate-js'></script>
+<link rel="https://api.w.org/" href="https://blog.clubedeautores.com.br/wp-json/" /><link rel="alternate" type="application/json" href="https://blog.clubedeautores.com.br/wp-json/wp/v2/media/7226" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://blog.clubedeautores.com.br/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://blog.clubedeautores.com.br/wp-includes/wlwmanifest.xml" /> 
+<link rel='shortlink' href='https://blog.clubedeautores.com.br/?p=7226' />
+<link rel="alternate" type="application/json+oembed" href="https://blog.clubedeautores.com.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.clubedeautores.com.br%2Fdownload-2-png" />
+<link rel="alternate" type="text/xml+oembed" href="https://blog.clubedeautores.com.br/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.clubedeautores.com.br%2Fdownload-2-png&#038;format=xml" />
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+
+!function(e,t){"object"==typeof exports&&"undefined"!=typeof module?module.exports=t():"function"==typeof define&&define.amd?define(t):(e="undefined"!=typeof globalThis?globalThis:e||self).Instafeed=t()}(this,function(){"use strict";function e(e,t){if(!e)throw new Error(t)}function t(t){e(!t||"object"==typeof t,"options must be an object, got "+t+" ("+typeof t+")");var o={accessToken:null,accessTokenTimeout:1e4,after:null,apiTimeout:1e4,apiLimit:null,before:null,debug:!1,error:null,filter:null,limit:null,mock:!1,render:null,sort:null,success:null,target:"instafeed",template:'<a href="{{link}}"><img title="{{caption}}" src="{{image}}" /></a>',templateBoundaries:["{{","}}"],transform:null};if(t)for(var n in o)"undefined"!=typeof t[n]&&(o[n]=t[n]);e("string"==typeof o.target||"object"==typeof o.target,"target must be a string or DOM node, got "+o.target+" ("+typeof o.target+")"),e("string"==typeof o.accessToken||"function"==typeof o.accessToken,"accessToken must be a string or function, got "+o.accessToken+" ("+typeof o.accessToken+")"),e("number"==typeof o.accessTokenTimeout,"accessTokenTimeout must be a number, got "+o.accessTokenTimeout+" ("+typeof o.accessTokenTimeout+")"),e("number"==typeof o.apiTimeout,"apiTimeout must be a number, got "+o.apiTimeout+" ("+typeof o.apiTimeout+")"),e("boolean"==typeof o.debug,"debug must be true or false, got "+o.debug+" ("+typeof o.debug+")"),e("boolean"==typeof o.mock,"mock must be true or false, got "+o.mock+" ("+typeof o.mock+")"),e("object"==typeof o.templateBoundaries&&2===o.templateBoundaries.length&&"string"==typeof o.templateBoundaries[0]&&"string"==typeof o.templateBoundaries[1],"templateBoundaries must be an array of 2 strings, got "+o.templateBoundaries+" ("+typeof o.templateBoundaries+")"),e(!o.template||"string"==typeof o.template,"template must null or string, got "+o.template+" ("+typeof o.template+")"),e(!o.error||"function"==typeof o.error,"error must be null or function, got "+o.error+" ("+typeof o.error+")"),e(!o.before||"function"==typeof o.before,"before must be null or function, got "+o.before+" ("+typeof o.before+")"),e(!o.after||"function"==typeof o.after,"after must be null or function, got "+o.after+" ("+typeof o.after+")"),e(!o.success||"function"==typeof o.success,"success must be null or function, got "+o.success+" ("+typeof o.success+")"),e(!o.filter||"function"==typeof o.filter,"filter must be null or function, got "+o.filter+" ("+typeof o.filter+")"),e(!o.transform||"function"==typeof o.transform,"transform must be null or function, got "+o.transform+" ("+typeof o.transform+")"),e(!o.sort||"function"==typeof o.sort,"sort must be null or function, got "+o.sort+" ("+typeof o.sort+")"),e(!o.render||"function"==typeof o.render,"render must be null or function, got "+o.render+" ("+typeof o.render+")"),e(!o.limit||"number"==typeof o.limit,"limit must be null or number, got "+o.limit+" ("+typeof o.limit+")"),e(!o.apiLimit||"number"==typeof o.apiLimit,"apiLimit must null or number, got "+o.apiLimit+" ("+typeof o.apiLimit+")"),this._state={running:!1,node:null,token:null,paging:null,pool:[]},this._options=o}return t.prototype.run=function(){var e=this;return this._debug("run","options",this._options),this._debug("run","state",this._state),this._state.running?(this._debug("run","already running, skipping"),!1):(this._start(),this._debug("run","getting dom node"),"string"==typeof this._options.target?this._state.node=document.getElementById(this._options.target):this._state.node=this._options.target,this._state.node?(this._debug("run","got dom node",this._state.node),this._debug("run","getting access token"),this._getAccessToken(function(t,o){if(t)return e._debug("onTokenReceived","error",t),void e._fail(new Error("error getting access token: "+t.message));e._debug("onTokenReceived","got token",o),e._state.token=o,e._showNext(function(t){if(t)return e._debug("onNextShown","error",t),void e._fail(t);e._finish()})}),!0):(this._fail(new Error("no element found with ID "+this._options.target)),!1))},t.prototype.hasNext=function(){var e=this._state.paging,t=this._state.pool;return this._debug("hasNext","paging",e),this._debug("hasNext","pool",t.length,t),t.length>0||e&&"string"==typeof e.next},t.prototype.next=function(){var e=this;return e.hasNext()?e._state.running?(e._debug("next","already running, skipping"),!1):(e._start(),void e._showNext(function(t){if(t)return e._debug("onNextShown","error",t),void e._fail(t);e._finish()})):(e._debug("next","hasNext is false, skipping"),!1)},t.prototype._showNext=function(e){var t=this,o=null,n=null,i="number"==typeof this._options.limit;if(t._debug("showNext","pool",t._state.pool.length,t._state.pool),t._state.pool.length>0){if(n=i?t._state.pool.splice(0,t._options.limit):t._state.pool.splice(0),t._debug("showNext","items from pool",n.length,n),t._debug("showNext","updated pool",t._state.pool.length,t._state.pool),t._options.mock)t._debug("showNext","mock enabled, skipping render");else try{t._renderData(n)}catch(s){return void e(s)}e(null)}else t._state.paging&&"string"==typeof t._state.paging.next?o=t._state.paging.next:(o="https://graph.instagram.com/me/media?fields=caption,id,media_type,media_url,permalink,thumbnail_url,timestamp,username&access_token="+t._state.token,t._options.apiLimit||"number"!=typeof t._options.limit?"number"==typeof t._options.apiLimit&&(t._debug("showNext","apiLimit set, overriding limit",t._options.apiLimit,t._options.limit),o=o+"&limit="+t._options.apiLimit):(t._debug("showNext","no apiLimit set, falling back to limit",t._options.apiLimit,t._options.limit),o=o+"&limit="+t._options.limit)),t._debug("showNext","making request",o),t._makeApiRequest(o,function(o,n){var i=null;if(o)return t._debug("onResponseReceived","error",o),void e(new Error("api request error: "+o.message));t._debug("onResponseReceived","data",n),t._success(n),t._debug("onResponseReceived","setting paging",n.paging),t._state.paging=n.paging;try{if(i=t._processData(n),t._debug("onResponseReceived","processed data",i),i.unused&&i.unused.length>0){t._debug("onResponseReceived","saving unused to pool",i.unused.length,i.unused);for(var r=0;r<i.unused.length;r++)t._state.pool.push(i.unused[r])}}catch(a){return void e(a)}if(t._options.mock)t._debug("onResponseReceived","mock enabled, skipping append");else try{t._renderData(i.items)}catch(s){return void e(s)}e(null)})},t.prototype._processData=function(e){var t="function"==typeof this._options.transform,o="function"==typeof this._options.filter,n="function"==typeof this._options.sort,i="number"==typeof this._options.limit,s=[],r=null,a=null,u=null,l=null,p=null;if(this._debug("processData","hasFilter",o,"hasTransform",t,"hasSort",n,"hasLimit",i),"object"!=typeof e||"object"!=typeof e.data||e.data.length<=0)return null;for(var c=0;c<e.data.length;c++){if(a=this._getItemData(e.data[c]),t)try{u=this._options.transform(a),this._debug("processData","transformed item",a,u)}catch(f){throw this._debug("processData","error calling transform",f),new Error("error in transform: "+f.message)}else u=a;if(o){try{l=this._options.filter(u),this._debug("processData","filter item result",u,l)}catch(f){throw this._debug("processData","error calling filter",f),new Error("error in filter: "+f.message)}l&&s.push(u)}else s.push(u)}if(n)try{s.sort(this._options.sort)}catch(f){throw this._debug("processData","error calling sort",f),new Error("error in sort: "+f.message)}return i&&(r=s.length-this._options.limit,this._debug("processData","checking limit",s.length,this._options.limit,r),r>0&&(p=s.slice(s.length-r),this._debug("processData","unusedItems",p.length,p),s.splice(s.length-r,r))),{items:s,unused:p}},t.prototype._extractTags=function(e){var t=/#([^\s]+)/gi,o=/[~`!@#$%^&*\(\)\-\+={}\[\]:;"'<>\?,\./|\\\s]+/i,n=[],i=null;if("string"==typeof e)for(;null!==(i=t.exec(e));)!1===o.test(i[1])&&n.push(i[1]);return n},t.prototype._getItemData=function(e){var t=null,o=null;switch(e.media_type){case"IMAGE":t="image",o=e.media_url;break;case"VIDEO":t="video",o=e.thumbnail_url;break;case"CAROUSEL_ALBUM":t="album",o=e.media_url}return{caption:e.caption,tags:this._extractTags(e.caption),id:e.id,image:o,link:e.permalink,model:e,timestamp:e.timestamp,type:t,username:e.username}},t.prototype._renderData=function(e){var t="string"==typeof this._options.template,o="function"==typeof this._options.render,n=null,i=null,s=null,r="";if(this._debug("renderData","hasTemplate",t,"hasRender",o),!("object"!=typeof e||e.length<=0)){for(var a=0;a<e.length;a++){if(n=e[a],o)try{i=this._options.render(n,this._options),this._debug("renderData","custom render result",n,i)}catch(u){throw this._debug("renderData","error calling render",u),new Error("error in render: "+u.message)}else t&&(i=this._basicRender(n));i?r+=i:this._debug("renderData","render item did not return any content",n)}for(this._debug("renderData","html content",r),(s=document.createElement("div")).innerHTML=r,this._debug("renderData","container",s,s.childNodes.length,s.childNodes);s.childNodes.length>0;)this._debug("renderData","appending child",s.childNodes[0]),this._state.node.appendChild(s.childNodes[0])}},t.prototype._basicRender=function(e){for(var t=new RegExp(this._options.templateBoundaries[0]+"([\\s\\w.]+)"+this._options.templateBoundaries[1],"gm"),o=this._options.template,n=null,i="",s=0,r=null,a=null;null!==(n=t.exec(o));)r=n[1],i+=o.slice(s,n.index),(a=this._valueForKeyPath(r,e))&&(i+=a.toString()),s=t.lastIndex;return s<o.length&&(i+=o.slice(s,o.length)),i},t.prototype._valueForKeyPath=function(e,t){for(var o=/([\w]+)/gm,n=null,i=t;null!==(n=o.exec(e));){if("object"!=typeof i)return null;i=i[n[1]]}return i},t.prototype._fail=function(e){!this._runHook("error",e)&&console&&"function"==typeof console.error&&console.error(e),this._state.running=!1},t.prototype._start=function(){this._state.running=!0,this._runHook("before")},t.prototype._finish=function(){this._runHook("after"),this._state.running=!1},t.prototype._success=function(e){this._runHook("success",e),this._state.running=!1},t.prototype._makeApiRequest=function(e,t){var o=!1,n=this,i=null,s=function(e,n){o||(o=!0,t(e,n))};(i=new XMLHttpRequest).ontimeout=function(){s(new Error("api request timed out"))},i.onerror=function(){s(new Error("api connection error"))},i.onload=function(e){var t=i.getResponseHeader("Content-Type"),o=null;if(n._debug("apiRequestOnLoad","loaded",e),n._debug("apiRequestOnLoad","response status",i.status),n._debug("apiRequestOnLoad","response content type",t),t.indexOf("application/json")>=0)try{o=JSON.parse(i.responseText)}catch(r){return n._debug("apiRequestOnLoad","json parsing error",r,i.responseText),void s(new Error("error parsing response json"))}200===i.status?s(null,o):o&&o.error?s(new Error(o.error.code+" "+o.error.message)):s(new Error("status code "+i.status))},i.open("GET",e,!0),i.timeout=this._options.apiTimeout,i.send()},t.prototype._getAccessToken=function(e){var t=!1,o=this,n=null,i=function(o,i){t||(t=!0,clearTimeout(n),e(o,i))};if("function"==typeof this._options.accessToken){this._debug("getAccessToken","calling accessToken as function"),n=setTimeout(function(){o._debug("getAccessToken","timeout check",t),i(new Error("accessToken timed out"),null)},this._options.accessTokenTimeout);try{this._options.accessToken(function(e,n){o._debug("getAccessToken","received accessToken callback",t,e,n),i(e,n)})}catch(s){this._debug("getAccessToken","error invoking the accessToken as function",s),i(s,null)}}else this._debug("getAccessToken","treating accessToken as static",typeof this._options.accessToken),i(null,this._options.accessToken)},t.prototype._debug=function(){var e=null;this._options.debug&&console&&"function"==typeof console.log&&((e=[].slice.call(arguments))[0]="[Instafeed] ["+e[0]+"]",console.log.apply(null,e))},t.prototype._runHook=function(e,t){var o=!1;if("function"==typeof this._options[e])try{this._options[e](t),o=!0}catch(n){this._debug("runHook","error calling hook",e,n)}return o},t});
+//# sourceMappingURL=instafeed.min.map</script>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+let list = []
+var entrou = 0
+
+var test1TagFeed = new Instafeed({
+	get: 'user',
+	accessToken: 'IGQWROa003U2N5UTFSeW9wV3A1YWxNVVJsejZAoRkl5QkNYMDRielF0S2w0cS1Kei1CZAVU2MFptVFU2N21ORDdTbDN0R1JNUEs2aGVDMW1odWF6OVBnRU8wUEp6ZA0NsQ25vQ3ZAwVjdqZAVpRMU9PQVAwNV9reHBQNU0ZD',
+	resolution: 'standard_resolution',
+	sortBy: 'most-recent',
+	filter: function (image) {
+		entrou++
+		if (!image.caption.includes('blog') && image.tags.indexOf('clubedeautoresportugal') >= 0) {
+			list.push({
+				type: "instagram", data: image.timestamp.substr(0, 19), legenda: image.caption, image: image.image, link: image.link, tag: image.tags[0] ?? ""
+			}
+					 )
+		}
+		if (image.caption.includes('Pensática') && image.tags.indexOf('clubedeautoresportugal') >= 0) {
+			list.push({
+				type: "podcast", data: image.timestamp.substr(0, 19), legenda: image.caption, image: image.image, link: "https://anchor.fm/clubedeautores"
+			}
+					 )
+		}
+		
+	}
+	,
+	limit: 500,
+	links: false,
+}
+								);
+function getYoutube() {
+	$.ajax({
+		method: "GET",
+		url: `https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=PLxNNgpJ0GFtad3dstuqG2JMq4PQlAtTE-&key=AIzaSyCxoHfl-7OeGReTj23tZCNe22-TKhQMjlc`,
+		success: function (data) {
+			entrou++
+			for (let index = 0; index < data.items.length; index++) {
+				const dataYt = data.items[index].snippet
+				list.push({
+					type: "youtube", data: dataYt.publishedAt, title: dataYt.title, videoUrl: dataYt.resourceId.videoId, capa: dataYt.thumbnails.medium.url }
+						 )
+			}
+		}
+		
+	}
+		  )}
+const url = 'blog.clubedeautores.com.br'
+const number = 10
+function getBlogPosts() {
+	$.ajax({
+		method: "GET",
+		url: `https://${url}
+/wp-json/wp/v2/posts?categories=3901&_fields[]=title&_fields[]=link&_fields[]=content&_fields[]=date&per_page=${number}
+`,
+		success: function (data) {
+			entrou++
+			for (i in data) {
+				list.push({
+					type: "blog", data: data[i].date, title: data[i].title.rendered, content: data[i].content.rendered.substr(0, 160), link: data[i].link
+				}
+						 )
+			}
+		}
+		
+	}
+		  ) 
+}
+// run both feeds
+window.addEventListener("load", init);
+function init() {
+	test1TagFeed.run();
+	getBlogPosts();
+	getYoutube();
+}
+var ordenados = []
+function creatTimeList() {
+	ordenados = list.sort(((x, y) => +new Date(x.data) - +new Date(y.data)))
+	if(window.screen.width < 767){
+		ordenados=ordenados.reverse()
+	}
+	var meses = [
+		"Jan",
+		"Fev",
+		"Mar",
+		"Abr",
+		"Mai",
+		"Jun",
+		"Jul",
+		"Ago",
+		"Set",
+		"Out",
+		"Nov",
+		"Dez"
+	];
+	for (i in ordenados) {
+		var d = new Date(ordenados[i].data);
+		var ss = d.getDate()
+		var s = meses[d.getMonth()]
+		if (ordenados[i].type == "blog") {
+			console.log(ordenados[i])
+			$("#timeline").append(`
+<div class='li'>
+<time>${ss + '/' + s}
+</time>
+<div class='div' >
+<p class='title'>${ordenados[i].title}
+<a href="${ordenados[i].link}
+" class='link' target="_blank" rel="noopener"><img class='blog' src ="https://cdn-icons-png.flaticon.com/512/49/49585.png?w=360"/></a></i></a>
+</div>
+</div>      
+`)
+		}
+		else if (ordenados[i].type == "instagram") {
+			$("#timeline").append(`
+<div class='li'>
+<time>${ss + '/' + s}
+</time>
+<div class='div .insta'   style="cursor:pointer;background-image: url(${ordenados[i].image}
+);background-position: center;background-repeat: no-repeat;background-size: cover; width:230px">
+<a href="${ordenados[i].link}
+" class='link' target="_blank" rel="noopener"><img class='insta' src = "https://cdn-icons-png.flaticon.com/128/2111/2111491.png"/></a>
+</div>
+</div>      
+`)
+		}
+		else if (ordenados[i].type == "youtube") {
+			$("#timeline").append(`
+<div class='li'>
+<time>${ss + '/' + s}
+</time>
+<div class='div .insta'   style="cursor:pointer;background-image: url(${ordenados[i].capa}
+);background-position: center;background-repeat: no-repeat;background-size: cover;">
+<a href="https://www.youtube.com/watch?v=${ordenados[i].videoUrl}
+&list=PLIuIg10F487qWQp3EhepHVicilJL2kb0V'" class='link' target="_blank" rel="noopener"><img class='insta' src = "https://i2.wp.com/multarte.com.br/wp-content/uploads/2020/04/youtube-preto.png?fit=512%2C512&ssl=1"/></a>
+</div>
+</div>    
+`)
+		}
+		else {
+			$("#timeline").append(`
+<div class='li'>
+<time>${ss + '/' + s}
+</time>
+<div class='div .insta'   style="cursor:pointer;background-image: url(${ordenados[i].image}
+);background-position: center;background-repeat: no-repeat;background-size: cover; width:230px">
+<a href="${ordenados[i].link}
+" class='link' target="_blank" rel="noopener"><img class='podcast' src ="https://cdn-icons-png.flaticon.com/512/4029/4029013.png"/></a>
+</div>
+</div>      
+`)
+		}
+	}
+	if (window.screen.width > 767 && list.length>3) {
+		$(function () {
+			$('.ol').slick({
+				dots: false,
+				infinite: false,
+				initialSlide: 1,
+				slidesToShow: 3.9,
+				swipeToSlide: true,
+				centerMode: true,
+				arrows: false,
+			}
+						  );
+		}
+		 );
+	}
+	else if (window.screen.width < 767) {
+		$(function () {
+			$('.ol').slick({
+				dots: false,
+				infinite: true,
+				initialSlide: 0,
+				slidesToShow: 1,
+				swipeToSlide: true,
+				centerMode: false,
+				arrows: true,
+				prevArrow: '<div class="slick-prev"></div>',
+				nextArrow: '<div class="slick-next"></div>'
+			}
+						  );
+		}
+		 );
+	}
+}
+setInterval(() => {
+	if (ordenados.length<1 && entrou > 2) {
+		
+		creatTimeList()
+		if(document.querySelector('.center')){
+		document.querySelector('.center').remove()}
+	}
+}
+			, 500);
+</script>
+<!-- end Simple Custom CSS and JS -->
+<style type="text/css">.entry-content {font-family: Open Sans; font-size:14px; font-weight: normal; color:#6B6B6B;}</style>
+<!-- WordPress Facebook Open Graph protocol plugin (WPFBOGP v2.0.13) http://rynoweb.com/wordpress-plugins/ -->
+<meta property="fb:app_id" content="476887409016481"/>
+<meta property="og:url" content="https://blog.clubedeautores.com.br/download-2-png"/>
+<meta property="og:title" content="download-2.png"/>
+<meta property="og:site_name" content="Blog Clube de Autores"/>
+<meta property="og:description" content=""/>
+<meta property="og:type" content="article"/>
+<meta property="og:image" content="http://blog.clubedeautores.com.br/wp-content/uploads/2012/12/facebook_200v200.jpg"/>
+<meta property="og:locale" content="pt_br"/>
+<!-- // end wpfbogp -->
+		<style type="text/css" id="wp-custom-css">
+			img.single-featured.wp-post-image.lazy.loaded {
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+.cda_slider_item_content {
+    position: absolute;
+    right: auto;
+    bottom: 0;
+    width: 45%;
+    height: 100%;
+    display: table;
+    table-layout: fixed;
+    left: 55%;
+}
+@media (max-width: 1023px){
+	.cda_posts_full {
+		display:block !important;
+	}
+	.cda_posts_full .cda_post {
+			width: 33.3333%;
+			width: 100%;
+			margin-right: 0px;
+			border-right: 0px;
+			border-left: 0px;
+	}
+}
+@media (max-width: 767px){
+.cda_slider_item_content {
+    height: 50%;
+    width: 100%;
+    left: 0px;
+}
+}		</style>
+		
+<!-- Google Analytcs -->
+<script type="text/javascript">
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-4900596-35']);
+	_gaq.push(['_trackPageview']);
+	
+	(function() {
+		var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	})();
+</script>
+
+<!-- Script Recaptcha Invisible -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+	function onSubmit(token) {
+		document.getElementById("form-cda-newsletter").submit();
+	}
+</script>
+
+</head>
+<body class="attachment attachment-template-default single single-attachment postid-7226 attachmentid-7226 attachment-png group-blog elementor-default elementor-kit-7209">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KK4MV3T"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="page" class="hfeed site">
+	<div class="nav nav-clube">
+		<ul class="list-inline container nav-clube">
+			<li><a href="https://clubedeautores.com.br" target="_BLANK">Clube de Autores</a></li>
+			<li><a href="https://profissionaisdolivro.com.br" target="_BLANK">Profissionais do Livro</a></li>
+			<li><a href="http://blog.clubedeautores.com.br/top-10">Top 10 Lan&ccedil;amentos</a></li>
+			<li><a href="https://anchor.fm/clubedeautores" target="_blank">Podcast do Clube</a></li>
+			<li><a href="https://blog.clubedeautores.com.br/feed">RSS</a></li>
+		</ul>
+	</div>
+	
+	<header class='cda_header'>
+		<div class='mobile_search'>
+			<div class='mobile_search__close'></div>
+			<div class='cda_header_form'>
+				<form method='GET' action='https://blog.clubedeautores.com.br'>	
+					<input type='text' name='s' placeholder='Procurar um post'>
+					<button type='submit'></button>
+				</form>
+			</div>
+		</div>
+		<div class='container'>
+			<div class='row'>
+				<div class='col-xs-12'>
+					<a href='https://blog.clubedeautores.com.br/' title='' class='cda_header_logo'>
+						<img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20212%2089'%3E%3C/svg%3E" data-src='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/images/blog_logo.png' width='212' height='89'>
+					</a>
+					<div class='cda_mobile_menu_button'></div>
+					<div class='cda_mobile_search_button'></div>
+					<div class='cda_header_form'>
+						<form method='GET' action='https://blog.clubedeautores.com.br'>	
+							<input type='text' name='s' placeholder='Procurar um post'>
+							<button type='submit'></button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</header>
+			<div class='cda_menu'>
+			<div class='cda_menu_close'></div>
+			<div class='container'>
+				<div class='row'>
+					<div class='col-xs-12'>
+													<a href='https://blog.clubedeautores.com.br/categoria/base-de-conhecimento' title='Base de conhecimento' class=''>
+								Base de conhecimento							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/blog' title='Blog' class=''>
+								Blog							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/clubedeautoresportugal' title='Editorial' class=''>
+								Editorial							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/escrever-um-livro' title='Escrever um livro' class=''>
+								Escrever um livro							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/ia-tecnologia' title='Inteligência Artificial e Tecnologia' class=''>
+								Inteligência Artificial e Tecnologia							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/novidades-tendencias' title='Novidades e Tendências' class=''>
+								Novidades e Tendências							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/papo-de-escritor' title='Papo de escritor' class=''>
+								Papo de escritor							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/podcast' title='Podcast' class=''>
+								Podcast							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/por-dentro-do-clube-de-autores' title='Por dentro do Clube de Autores' class=''>
+								Por dentro do Clube de Autores							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/publicar-um-livro' title='Publicar um livro' class=''>
+								Publicar um livro							</a>
+													<a href='https://blog.clubedeautores.com.br/categoria/registros-direitos-autorais' title='Registros &amp; Direitos Autorais' class=''>
+								Registros &amp; Direitos Autorais							</a>
+											</div>
+				</div>
+			</div>
+		</div>
+		<div id="content" class="site-content">
+
+		<div class="top-section">
+								</div>
+
+		<div class="container main-content-area">
+			<div class="row">
+				<div class="main-content-inner col-xs-12">
+							<div class="post-inner-content">
+					<article id="post-7226" class="post-7226 attachment type-attachment status-inherit hentry">
+						<header class="entry-header">
+							<h1 class="entry-title">download-2.png</h1>
+
+							<div class="entry-meta">
+								<span class="posted-on"><i class="fa fa-calendar"></i> <a href="https://blog.clubedeautores.com.br/download-2-png" rel="bookmark"><time class="entry-date published" datetime="2022-07-26T12:19:36-03:00">26 de julho de 2022</time><time class="updated" datetime="2022-10-18T20:22:36-03:00">18 de outubro de 2022</time></a></span><span class="byline"> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="https://blog.clubedeautores.com.br/author/clubedeautores">Clube de Autores</a></span></span>							</div><!-- .entry-meta -->
+
+							<nav role="navigation" id="image-navigation" class="navigation-image nav-links">
+								<div class="nav-previous"><a href='https://blog.clubedeautores.com.br/mercado-livre-logo-1-png'>&lt;i class=&quot;fa fa-chevron-left&quot;&gt;&lt;/i&gt; Anterior</a></div>
+								<div class="nav-next"><a href='https://blog.clubedeautores.com.br/logo-estante-virtual-png'>Próximo &lt;i class=&quot;fa fa-chevron-right&quot;&gt;&lt;/i&gt;</a></div>
+							</nav><!-- #image-navigation -->
+						</header><!-- .entry-header -->
+
+						<div class="entry-content">
+
+							<div class="entry-attachment">
+								<div class="attachment">
+									
+									<a href="https://blog.clubedeautores.com.br/logo-estante-virtual-png" title="download-2.png" rel="attachment"><img width="597" height="84" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20597%2084'%3E%3C/svg%3E" data-src="https://blog.clubedeautores.com.br/wp-content/uploads/2022/07/download-2.png" class="attachment-1200x1200 size-1200x1200 lazy" alt="" loading="lazy" data-srcset="https://blog.clubedeautores.com.br/wp-content/uploads/2022/07/download-2.png 597w, https://blog.clubedeautores.com.br/wp-content/uploads/2022/07/download-2-300x42.png 300w, https://blog.clubedeautores.com.br/wp-content/uploads/2022/07/download-2-500x70.png 500w" data-sizes="(max-width: 597px) 100vw, 597px" /></a>
+								</div><!-- .attachment -->
+
+															</div><!-- .entry-attachment -->
+
+														
+						</div><!-- .entry-content -->
+
+						<footer class="entry-meta">
+						</footer><!-- .entry-meta -->
+					</article><!-- #post-7226 -->
+				</div>
+				
+			
+</div>
+</div><!-- close .*-inner (main-content or sidebar, depending if sidebar is used) -->
+</div><!-- close .row -->
+</div><!-- close .container -->
+</div><!-- close .site-content -->
+<div class='cda_newsletter' id="cda_newsletter_footer">
+    <div class='container'>
+        <form class="form-newsletter" id='form-cda-newsletter' action="https://blog.clubedeautores.com.br/download-2-png"  method="post">
+            <div class="row">
+                <div class="col-md-3 col-xs-12">Assine a Nossa Newsletter</div>
+                <div class="col-md-3 col-xs-12">
+                    <input name="form_name" type="text" placeholder="Nome*" required="required">
+                </div>
+                <div class="col-md-4 col-xs-12">
+                    <input name="form_email" type="text" placeholder="E-mail*" required="required">
+                </div>
+                
+                <input type="hidden" name="site_func" value="save_rdstation_newsletter_lead">
+                <input type="hidden" name="redirect_to" value="https://blog.clubedeautores.com.br/download-2-png?rd_action=">
+                <div class="col-md-2 col-xs-12">
+                    <button class="g-recaptcha"
+                    data-sitekey="6Lcbb84gAAAAANOR-fBBM3PbZ3gvwqAvKDKRfU1V"
+                    data-size="invisible" data-callback='onSubmit'>Assinar</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+<div id="footer-area">
+    <footer class='cda_footer'>
+        <div class='container'>
+            <div class='row align-items-start'>
+                <div class='col-lg-3 col-md-4 col-sm-6'>
+                    <div class='cda_footer_title'>Categorias</div>
+                    <a href='https://blog.clubedeautores.com.br/categoria/escrever-um-livro' title='Escrever um livro'>Escrever um livro</a>
+                    <a href='https://blog.clubedeautores.com.br/categoria/novidades-tendencias' title='Novidades e Tendências'>Novidades e Tendências</a>
+                    <a href='https://blog.clubedeautores.com.br/categoria/papo-de-escritor' title='Papo de escritor'>Papo de escritor</a>
+                    <a href='https://blog.clubedeautores.com.br/categoria/por-dentro-do-clube-de-autores' title='Por dentro do Clube de Autores'>Por dentro do Clube de Autores</a>
+                    <a href='https://blog.clubedeautores.com.br/categoria/publicar-um-livro' title='Publicar um livro'>Publicar um livro</a>
+                    <a href='https://blog.clubedeautores.com.br/categoria/publicar-um-livro' title='Registros &amp; Direitos Autorais'>Registros &amp; Direitos Autorais</a>
+                </div>
+                <div class='col-lg-3 col-md-4 col-sm-6'>
+                    <div class='cda_footer_title'>Guias para Autores</div>
+                    <a href='http://blog.clubedeautores.com.br/como-publicar-um-livro' title='Como publicar um livro'>Como publicar um livro</a>
+                    <a href='https://blog.clubedeautores.com.br/como-escrever-um-livro' title='Como escrever um livro'>Como escrever um livro</a>
+                    <br><br>
+                </div>
+                <div class='col-lg-3 col-md-4 col-sm-6'>
+                    <div class='cda_footer_title'>Sobre o Clube de Autores</div>
+                    <a href='https://clubedeautores.com.br/webpage/quem-somos' title='Sobre nós' target='_blank'>Sobre nós</a>
+                    <a href='https://clubedeautores.com.br/webpage/partner_stores' title='Livrarias parceiras' target='_blank'>Livrarias parceiras</a>
+                    <a href='https://clubedeautores.com.br/webpage/tour' title='Dúvidas Frequentes (FAQ)' target='_blank'>Dúvidas Frequentes (FAQ)</a>
+                    <a href='http://blog.clubedeautores.com.br/top-10' title='Top 10 livros independentes'>Top 10 livros independentes</a>
+                </div>
+                <div class='col-lg-3 col-md-4 col-sm-6'>
+                    <div class='cda_footer_title'>Seja um Autor Independente</div>
+                    <a href='https://clubedeautores.com.br/#publish' title='Publique seu livro' target='_blank'>Publique seu livro</a>
+                    <a href='https://clubedeautores.com.br/webpage/compras-em-quantidade' title='Compre sua obra em quantidade' target='_blank'>Compre sua obra em quantidade</a>
+                    <p>Precisa de ajuda? Fale conosco!</p>
+                    <a href='mailto:atendimento@clubedeautores.com.br' title='E-mail de Atendimento'>atendimento@clubedeautores.com.br</a>
+                    <a href='https://clubedeautores.com.br/' title='Clube de Autores' target='_blank'><img class="lazy" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201%201'%3E%3C/svg%3E" data-src='https://clubedeautores.com.br/assets/newstyle/logo-clube-de-autores-5c55fa96b2b0e4e9c1349230f8647b61c6c3450a4f92d380fc9f809ecbefe97c.svg' alt='Logo Clube de Autores'></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</div><!-- #page -->
+
+    <script>
+
+        function rd_station_form_feedback_newsletter(){            
+            showFormRdMessage = false;
+            formRdMessageStatus = '';
+            formRdMessageDetails = '';
+
+            if(showFormRdMessage == false ){
+                return false;
+            } 
+
+            if(formRdMessageStatus == 'ok'){
+                alert('Inscrição realizada com sucesso!');
+                return true;
+            }
+
+
+            if(formRdMessageDetails == 'fields'){
+                alert('Houve um problema na validação dos campos, por favor verifique e tente novamente!');
+                return true;
+            }
+            else{
+                //formRdMessageDetails == 'rd'
+                alert('Houve um problema ao salvar seu contato em nossa base, por favor tente novamente dentro de instantes!');
+                return true;
+            }
+        }
+
+        rd_station_form_feedback_newsletter();
+    </script>
+<script type='text/javascript' id='7c34b84ad-js-extra'>
+/* <![CDATA[ */
+var localize = {"ajaxurl":"https:\/\/blog.clubedeautores.com.br\/wp-admin\/admin-ajax.php","nonce":"e20d36ee7b","i18n":{"added":"Added ","compare":"Compare","loading":"Loading..."},"page_permalink":"https:\/\/blog.clubedeautores.com.br\/download-2-png","cart_redirectition":"","cart_page_url":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-content/uploads/essential-addons-elementor/734e5f942.min.js?ver=1760710400' id='7c34b84ad-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/js/modernizr.min.js?ver=1.0.0.1' id='sparkling-modernizr-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/js/bootstrap.min.js?ver=1.0.0.1' id='sparkling-bootstrapjs-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/js/functions.min.js?v=1&#038;ver=1.0.0.1' id='sparkling-functions-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-content/themes/sparkling/inc/js/skip-link-focus-fix.js?ver=20140222' id='sparkling-skip-link-focus-fix-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-includes/js/comment-reply.min.js?ver=5.7' id='comment-reply-js'></script>
+<script type='text/javascript' src='https://blog.clubedeautores.com.br/wp-includes/js/wp-embed.min.js?ver=5.7' id='wp-embed-js'></script>
+
+<script>window.w3tc_lazyload=1,window.lazyLoadOptions={elements_selector:".lazy",callback_loaded:function(t){var e;try{e=new CustomEvent("w3tc_lazyload_loaded",{detail:{e:t}})}catch(a){(e=document.createEvent("CustomEvent")).initCustomEvent("w3tc_lazyload_loaded",!1,!1,{e:t})}window.dispatchEvent(e)}}</script><script async src="https://blog.clubedeautores.com.br/wp-content/plugins/w3-total-cache/pub/js/lazyload.min.js"></script></body>
+
+</html>
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+Object Caching 0/0 objects using disk
+Page Caching using disk{w3tc_pagecache_reject_reason}
+Lazy Loading
+
+Served from: blog.clubedeautores.com.br @ 2025-10-17 11:13:20 by W3 Total Cache
+-->
